@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-12-11T15:30:00-08:00",
+  "items": [
+    {
+      "id": "cc-citi-due",
+      "type": "bill_due",
+      "title": "Pay Citi Card",
+      "subtitle": "Autopay off — manual pay",
+      "dueDate": "2026-12-13",
+      "time": null
+    },
+    {
+      "id": "cc-chase-dec",
+      "type": "stmt_ready",
+      "title": "Chase Statement Generated",
+      "subtitle": "Schedule payment before Dec 24",
+      "dueDate": "2026-12-24",
+      "time": null
+    },
+    {
+      "id": "dr-dentist",
+      "type": "appointment",
+      "title": "Dental Cleaning — Dr. Lee",
+      "subtitle": "Arrive 10 min early",
+      "dueDate": "2026-12-15",
+      "time": "10:30 AM"
+    },
+    {
+      "id": "todo-1",
+      "type": "todo",
+      "title": "Pick up prescription refill",
+      "subtitle": "",
+      "dueDate": null,
+      "time": null
+    },
+    {
+      "id": "todo-2",
+      "type": "todo",
+      "title": "Call pharmacy about coverage",
+      "subtitle": "Before 5:00 PM",
+      "dueDate": null,
+      "time": null
+    }
+  ]
+}

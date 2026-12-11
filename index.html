@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11141A">
+  <meta name="description" content="Glanceable reminder display for bills, statements, appointments, and to-dos.">
+  <title>Desk Glance</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-bill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <line x1="12" y1="8" x2="12" y2="12.5"/>
+      <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-stmt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="3" width="16" height="18" rx="2.5"/>
+      <line x1="8" y1="9" x2="16" y2="9"/>
+      <line x1="8" y1="13" x2="16" y2="13"/>
+      <line x1="8" y1="17" x2="12.5" y2="17"/>
+    </symbol>
+    <symbol id="icon-appt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="2.5"/>
+      <line x1="8" y1="3" x2="8" y2="7"/>
+      <line x1="16" y1="3" x2="16" y2="7"/>
+      <line x1="3" y1="10" x2="21" y2="10"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="5 12.5 10 17.5 19 7"/>
+    </symbol>
+  </svg>
+
+  <header class="top-bar" id="topBar">
+    <div class="top-bar-left">
+      <span class="top-date" id="topDate">—</span>
+    </div>
+    <div class="top-bar-right">
+      <button type="button" class="sync-btn" id="syncBtnPortrait" aria-label="Refresh reminders">
+        <span class="sync-dot" id="syncDotPortrait" aria-hidden="true"></span>
+        <span class="sync-label" id="syncLabelPortrait">Sync</span>
+      </button>
+      <span class="top-clock" id="topClock">--:--</span>
+    </div>
+  </header>
+
+  <main class="app-layout" id="appLayout">
+    <aside class="landscape-rail" aria-label="Clock and Next Up">
+      <div class="rail-header">
+        <div class="rail-clock" id="railClock">--:--</div>
+        <div class="rail-meta">
+          <span class="rail-date" id="railDate">—</span>
+          <button type="button" class="sync-btn" id="syncBtnLandscape" aria-label="Refresh reminders">
+            <span class="sync-dot" id="syncDotLandscape" aria-hidden="true"></span>
+            <span class="sync-label" id="syncLabelLandscape">Sync</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="spotlight-wrap" id="spotlightWrap" aria-label="Next Up">
+        <div class="spotlight-heading">NEXT UP</div>
+        <div class="spotlight-slot" id="spotlightSlot"></div>
+      </section>
+    </aside>
+
+    <section class="feed-pane" id="feedPane" aria-label="Reminders">
+      <div class="status-banner" id="statusBanner" role="status" hidden></div>
+      <div class="cards-list" id="activeList" role="list"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-title">All caught up</p>
+        <p class="empty-sub">No active reminders</p>
+      </div>
+
+      <details class="completed-section" id="completedSection" hidden>
+        <summary class="completed-summary">
+          <span class="completed-summary-label">Completed</span>
+          <span class="completed-count" id="completedCount">0</span>
+        </summary>
+        <div class="cards-list completed-list" id="completedList" role="list"></div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
