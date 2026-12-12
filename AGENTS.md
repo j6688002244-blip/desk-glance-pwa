@@ -27,3 +27,4 @@ A single-purpose, high-contrast, glanceable Progressive Web App (PWA) built spec
 1. Enter **Plan mode** (`Shift+Tab`) before creating or modifying files; test responsive layout specifically at **360×640** and **640×360** in DevTools device emulation.
 2. Keep `data/tasks.json` decoupled behind a single `DATA_URL` constant in `js/app.js` so V2 can switch to a Google Calendar JSON endpoint by changing one line.
 3. Verify offline behavior: toggling a task's "done" state must persist in `localStorage` across reloads and survive Wi-Fi drops.
+4. **Auto-commit & push verified changes:** After every successful, verified code change, automatically stage, commit with a concise message, and push to `origin main` so GitHub Pages updates immediately for testing on the LG Phoenix 4.
