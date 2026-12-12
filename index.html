@@ -7,7 +7,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="description" content="Glanceable reminder display for bills, statements, appointments, and to-dos.">
-  <title>Desk Glance</title>
+  <title>Desk Glance v1</title>
   <!-- Omit manifest link so Chrome 101 on Android 8.1 creates a native standalone WebappActivity shortcut instead of minting a crashing WebAPK -->
   <link rel="icon" sizes="192x192" href="./icons/icon-192.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
@@ -42,6 +42,7 @@
   <header class="top-bar" id="topBar">
     <div class="top-bar-left">
       <span class="top-date" id="topDate">—</span>
+      <span class="app-version">v1</span>
     </div>
     <div class="top-bar-right">
       <button type="button" class="sync-btn" id="syncBtnPortrait" aria-label="Refresh reminders">
@@ -58,6 +59,7 @@
         <div class="rail-clock" id="railClock">--:--</div>
         <div class="rail-meta">
           <span class="rail-date" id="railDate">—</span>
+          <span class="app-version">v1</span>
           <button type="button" class="sync-btn" id="syncBtnLandscape" aria-label="Refresh reminders">
             <span class="sync-dot" id="syncDotLandscape" aria-hidden="true"></span>
             <span class="sync-label" id="syncLabelLandscape">Sync</span>

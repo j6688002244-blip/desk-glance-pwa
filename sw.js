@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'desk-glance-v3';
+const CACHE_NAME = 'desk-glance-v4';
 const APP_SHELL = [
   './',
   './index.html',
@@ -42,9 +42,10 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   const isDataRequest = url.pathname.endsWith('/data/tasks.json');
+  const isNavRequest = request.mode === 'navigate' || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/');
 
-  // Network-first with cache fallback for dynamic tasks data.
-  if (isDataRequest) {
+  // Network-first with cache fallback for HTML entry and dynamic tasks data.
+  if (isDataRequest || isNavRequest) {
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -54,7 +55,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(request).then((hit) => hit || caches.match('./index.html')))
     );
     return;
   }

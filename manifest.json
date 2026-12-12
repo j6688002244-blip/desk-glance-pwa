@@ -1,6 +1,6 @@
 {
-  "name": "Desk Glance",
-  "short_name": "Desk Glance",
+  "name": "Desk Glance v1",
+  "short_name": "Desk Glance v1",
   "description": "High-contrast glanceable reminder display for bills, statements, appointments, and to-dos.",
   "start_url": "./index.html",
   "scope": "./",
