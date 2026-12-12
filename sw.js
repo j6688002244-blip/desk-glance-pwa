@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'desk-glance-v2';
+const CACHE_NAME = 'desk-glance-v3';
 const APP_SHELL = [
   './',
   './index.html',

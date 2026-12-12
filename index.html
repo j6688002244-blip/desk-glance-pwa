@@ -4,9 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#11141A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="description" content="Glanceable reminder display for bills, statements, appointments, and to-dos.">
   <title>Desk Glance</title>
-  <link rel="manifest" href="./manifest.json">
+  <!-- Omit manifest link so Chrome 101 on Android 8.1 creates a native standalone WebappActivity shortcut instead of minting a crashing WebAPK -->
+  <link rel="icon" sizes="192x192" href="./icons/icon-192.png">
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <link rel="stylesheet" href="./css/styles.css">
